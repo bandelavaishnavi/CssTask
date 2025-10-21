@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hideway</title>
+    <style>
+    .nav {
+    display: flex;
+    background-image: url("https://assets.simplotel.com/simplotel/image/upload/x_0,y_275,w_1600,h_904,r_0/q_80,w_1600,dpr_1,f_auto,fl_progressive,c_limit/ocean-spray/OS-Sunrise_on_Main_Block_Promenade_xs7uc4");
+    background-repeat: no-repeat;
+    height: 900px;
+    margin: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.sub-nav1 {
+    display: flex;
+    margin-top: 50px;
+    column-gap: 20px;
+}
+.sub-nav1 > p, div > p {
+    padding-top: 5px;
+}
+.sub-nav2 {
+    display: flex;
+    margin-top: 50px;
+    column-gap: 20px;
+}
+
+.sub-nav2 >div > p {
+    border: 2px solid black;
+    width: 110px;
+    height: 35px;
+    padding: 2px;
+    padding-left: 15px;
+    cursor: pointer;
+}
+.sub-nav2 > div > p:hover {
+    background-color: black;
+    color: white;
+
+}
+.hide {
+    display: none;
+    position: absolute;
+    width: 150px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.child-nav {
+    position: relative;
+}
+.child-nav:hover  .hide {
+    display: block;
+}
+.class1 {
+    display: flex;
+    position: relative;
+    cursor: pointer;
+}
+.class1 > div > .class1a {
+    border: 2px solid white;
+    display: none;
+    position: absolute;
+    height: 250px;
+    width: 250px;
+    z-index: 20;
+    margin-top: -300px;
+    margin-left: 50px;
+}
+.class1 > div:hover .class1a{
+    display: block;
+}
+.class1 > div > img {
+    height: 350px;
+    width: 350px;
+}
+.class1 > div > p {
+    position: absolute;
+    top: 55%;
+    padding-left: 140px;
+    color: white;
+    font-size: 20px;
+}
+.class1 > div {
+    margin: 20px;
+    margin-top: 100px;
+}
+.class1, .class2, .class3 {
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.class2 {
+    display: flex;
+}
+.class2 > p{
+    text-align: left;
+
+}
+.class2 > h2 {
+    width: 100%;
+    margin-left: 20px;
+}
+.class3 {
+    margin: 30px;
+    margin-bottom: 150px;
+}
+.class3 > p {
+    margin-left: 585px;
+    background-color: white;
+    height: 50px;
+    width: 130px;
+    border: black 2px solid;
+    padding: 14px;
+    padding-left: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+.class3 > p:hover {
+    background-color: black;
+    color: white;
+}
+.class4 > img {
+    height: 700px;
+    width: 100%;
+}
+.class4 {
+    position: relative;
+    margin-bottom: 150px;
+}
+.class4 > div {
+    position: absolute;
+    bottom: 0;
+    color: white;
+    top: 40%;
+    left: 30%;
+    text-align: center;
+}
+.class4 > div > h1 {
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif; 
+}
+.class4 > div > p {
+    border: white solid 3px;
+    width: 180px;
+    height: 70px;
+    padding: 20px;
+    margin-left: 250px;
+    margin-top: 50px;
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+
+.class4 > div > p:hover {
+    background-color: white;
+    color: black;
+}
+.class5 {
+    display: flex;
+    justify-content: space-evenly;
+}
+.class5  > div > a {
+    text-decoration: none;
+    color: black;
+}
+.class6a > img {
+    height: 350px;
+    width: 550px;
+}
+.class6b > img {
+    height: 170px;
+    width: 170px;
+    margin-left: 10px;
+}
+.class6, .class6a , .class6b {
+    display: flex;
+    box-sizing: border-box;
+}
+.class6 {
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.class6b {
+    flex-wrap: wrap;
+    margin-left: 20px;
+    row-gap: 7px;
+}
+.class7 {
+    background-image: url('https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2023/11/08140013/Feature-Goa-Marriott-Resort-Spa.jpg?tr=w-1366,f-jpg,pr-true');
+    margin: 50px;
+    height: 400px;
+}
+.class7 > .center {
+    text-align: center;
+    padding-top: 120px;  
+}
+.class7 > .footer {
+    padding-left: 100px;
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.class7 > .footer > p > a {
+    text-decoration: none;
+    color: black;
+}
+.class7 > .center > input {
+    height: 50px;
+    width: 300px;
+}
+.class7 > .footer > .right > a {
+    text-decoration: none;
+    color: white;
+    column-gap: 10px;
+    margin-left: 10px;
+}
+    </style>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3096/3096988.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css=" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="nav">
+        <div class="sub-nav1">
+            <h3>Hideway</h3>
+            <div class="child-nav">
+            <p>Home</p>
+            <div class="hide">
+                <p>slider header</p>
+                <p>slider classic</p>
+                <p>static header</p>
+                <p>static classic</p>
+                <p>youtube background</p>
+                <p>background</p>
+                <p>video background</p>
+            </div></div>
+            <div class="child-nav">
+            <p>Pages</p>
+            <div class="hide">
+                <p>Gallery</p>
+                <p>Amentics</p>
+                <p>Packages</p>
+                <p>Rooms</p>
+                <p>Booking</p>
+                <p>Our History</p>
+                <p>Blog</p>
+                <p>Testimonials</p>
+                <p>FAQ</p>
+            </div></div>
+
+            <p>Contact</p>
+
+            <div class="child-nav"></About></p>
+            <div class="hide">
+                <p>Google Maps</p>
+                <p>Contact Form</p>
+                <p>Grids</p>
+                <p>Icons</p>
+                <p>Buttons</p>
+                <p>Layout Helpers</p>
+                <p>Model Video</p>
+                <p>Sliders</p>
+                <p>Top Gallery</p>
+            </div></div>
+        </div>
+        <div class="sub-nav2">
+            <div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></div>
+            <div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+  <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+</svg></div>
+            <div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-google" viewBox="0 0 16 16">
+  <path d="M15.545 6.558a9.4 9.4 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.7 7.7 0 0 1 5.352 2.082l-2.284 2.284A4.35 4.35 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.8 4.8 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.7 3.7 0 0 0 1.599-2.431H8v-3.08z"/>
+</svg></div>
+            <div><p>Book the Slot</p></div>
+        </div>
+    </div>
+
+    <div class="class1">
+        <div><img src="https://prium.github.io/hideaway/assets/images/thumb-gallery.jpg" alt=""><div class="class1a"></div><p>Gallery</p></div>
+        <div><img src="https://prium.github.io/hideaway/assets/images/thumb-amneities.jpg" alt=""><div class="class1a"></div><p>Amnetics</p></div>
+        <div><img src="https://prium.github.io/hideaway/assets/images/thumb-packages.jpg" alt=""><div class="class1a"></div><p>Packages</p></div>
+    </div>
+
+    <div class="class2">
+        <h2>An inviting escape</h2>
+        <p>Discover a sanctuary where comfort meets tranquility. Our resort offers an array of amenities designed to provide you with an unforgettable experience. From luxurious accommodations to exquisite dining options, every detail is crafted to ensure your stay is nothing short of exceptional. Whether you're seeking relaxation by the pool, adventurous excursions, or serene spa treatments, our resort is your perfect getaway.</p>
+    </div>
+    <div class="class3">
+        <p>Our History</p>
+    </div>
+
+    <div class="class4">
+        <img src="https://media1.thrillophilia.com/filestore/8t3i5x7cxz8tgupyt58q4ow2og58_slide1.jpg?w=753&h=450&dpr=2.0"alt="">
+        <div>
+        <h1> welcome to Hideaway resort</h1>
+        <p>Book Your Slot</p>
+        </div>
+    </div><br>
+
+    <div class="class5">
+        <p>New York, NY</p>
+        <div><a href="">Instagram / </a><a href="">Facebook / </a><a href="">Twitter</a></div>
+    </div>
+
+    <div class="class6">
+        <div class="class6a">
+            <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2025/08/21001155/Mountain-Shadows-Resort-Wayanad.jpg" alt="">
+        </div>
+        <div class="class6b">
+            <img src="https://prium.github.io/hideaway/assets/images/feature/3.jpg" alt="">
+            <img src="https://prium.github.io/hideaway/assets/images/feature/8.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="class7">
+        <div class="center">
+        <h3>Stay Updated!</h3>
+        <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+        <input type="text" placeholder="Enter Your Name">
+        <input type="submit" style="height: 50px; width: 100px;"></div>
+        <div class="footer">
+            <p><a href="">© 2025 Hideaway Resort. All Rights Reserved.</a></p>                      
+            <div class="right">
+                <a href="">Home</a>
+                <a href="">Book Now</a>
+                <a href="">Contact</a>
+                <a href="">Events</a>
+                <a href="">Policies</a>
+                <a href="">Terms & Conditions</a>
+                <a href="">Privacy Policy</a>
+                <a href="">FAQs</a>
+                <a href="">Sitemap</a>
+                <a href="">Blog</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
